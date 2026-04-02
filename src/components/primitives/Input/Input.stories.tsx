@@ -23,7 +23,7 @@ export const WithHint: Story = {
   args: {
     label: 'Email',
     placeholder: 'you@example.com',
-    hint: 'We'll never share your email.',
+    hint: "We'll never share your email.",
     type: 'email',
   },
 }
