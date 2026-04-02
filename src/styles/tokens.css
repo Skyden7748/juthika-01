@@ -1,0 +1,51 @@
+/* ── Juthika Design Tokens ─────────────────────────────────────────
+   Change a value here → it reflects everywhere in the app.
+   These are wired into Tailwind via globals.css @theme.
+──────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Brand Colors */
+  --color-cream:        #F5F0E8;
+  --color-cream-light:  #FAF7F2;
+  --color-maroon:       #7A1B1B;
+  --color-maroon-dark:  #5C1212;
+  --color-maroon-light: #9B2222;
+  --color-ink:          #1C1C1C;
+  --color-ink-muted:    #4A4A4A;
+  --color-ink-subtle:   #8A8A8A;
+  --color-border:       #E0D8CC;
+  --color-white:        #FFFFFF;
+
+  /* Typography */
+  --font-sans:   var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono:   var(--font-geist-mono), monospace;
+
+  /* Spacing scale (base 4px) */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Border radius */
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+
+  /* Transitions */
+  --transition-fast:   150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow:   400ms ease;
+}

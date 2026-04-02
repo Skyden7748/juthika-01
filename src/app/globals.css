@@ -117,6 +117,76 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+/* ── Page-load entrance animations ── */
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadein {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.anim-fade-down { animation: fadeSlideDown 0.55s ease-out both; }
+.anim-fade-up   { animation: fadeSlideUp   0.6s  ease-out both; }
+.anim-fadein    { animation: fadein        0.7s  ease-out both; }
+
+.anim-delay-150 { animation-delay: 150ms; }
+.anim-delay-300 { animation-delay: 300ms; }
+.anim-delay-450 { animation-delay: 450ms; }
+.anim-delay-500 { animation-delay: 500ms; }
+
+/* ── Bridal nav shimmer ── */
+@keyframes bridal-shimmer {
+  0%   { background-position: -250% center; }
+  50%  { background-position: 250% center; }
+  100% { background-position: 250% center; }
+}
+.nav-bridal {
+  background: linear-gradient(
+    90deg,
+    #1C1C1C 0%,
+    #1C1C1C 8%,
+    #3D2410 18%,
+    #7A4E22 30%,
+    #B07840 42%,
+    #D4B07A 48%,
+    #EDD9A3 50%,
+    #D4B07A 52%,
+    #B07840 58%,
+    #7A4E22 70%,
+    #3D2410 82%,
+    #1C1C1C 92%,
+    #1C1C1C 100%
+  );
+  background-size: 350% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: bridal-shimmer 5.5s ease-in-out infinite;
+}
+.nav-bridal:hover {
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+  color: #7A1B1B;
+}
+
+/* ── Scroll reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -126,5 +196,12 @@
   }
   html {
     @apply font-sans;
+  }
+  /* ── Lora for all body / small text ── */
+  p,
+  li,
+  blockquote,
+  cite {
+    font-family: var(--font-body);
   }
 }
